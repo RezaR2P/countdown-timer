@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CountDown Timer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="timer-container">
+      <h1>Countdown Timer</h1>
+      <div id="countdown" class="countdown">
+        <p><span id="days">00</span> days</p>
+        <p><span id="hours">00</span> hours</p>
+        <p><span id="minutes">00</span> minutes</p>
+        <p><span id="seconds">00</span> seconds</p>
+      </div>
+
+      <div class="input-container">
+        <input type="number" name="" id="inputDays" placeholder="Days" />
+        <input type="number" name="" id="inputHours" placeholder="Hours" />
+        <input
+          type="number"
+          name=""
+          id="inputMinutes"
+          placeholder="Minutes"
+          max="59"
+          min="0"
+        />
+        <input
+          type="number"
+          name=""
+          id="inputSeconds"
+          placeholder="Seconds"
+          max="59"
+          min="0"
+        />
+      </div>
+      <button id="startTimer">Start Timer</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
